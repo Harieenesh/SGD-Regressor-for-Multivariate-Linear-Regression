@@ -23,7 +23,7 @@ Program:
 ```
 /*
 Program to implement the multivariate linear regression model for predicting the price of the house and number of occupants in the house with SGD regressor.
-Developed by: Sha Harieenesh
+Developed by: Harieenesh Sha
 RegisterNumber: 212224040099
 */
 ```
